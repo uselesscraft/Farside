@@ -93,7 +93,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.100.0.1199",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"zelda",
   "resources":[
@@ -185,7 +185,6 @@
     {"id":{"name":"scr_sine","path":"scripts/scr_sine/scr_sine.yy",},},
     {"id":{"name":"shd_dark","path":"shaders/shd_dark/shd_dark.yy",},},
     {"id":{"name":"shd_sunset","path":"shaders/shd_sunset/shd_sunset.yy",},},
-    {"id":{"name":"shd_white","path":"shaders/shd_white/shd_white.yy",},},
     {"id":{"name":"mus_battle","path":"sounds/mus_battle/mus_battle.yy",},},
     {"id":{"name":"mus_Duster","path":"sounds/mus_Duster/mus_Duster.yy",},},
     {"id":{"name":"mus_Forest","path":"sounds/mus_Forest/mus_Forest.yy",},},
