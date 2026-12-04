@@ -74,7 +74,7 @@
     },
     "name":"spr_eliasbattleidle",
     "playback":1,
-    "playbackSpeed":1.5,
+    "playbackSpeed":1.25,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",

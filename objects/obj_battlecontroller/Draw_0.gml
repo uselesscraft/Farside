@@ -29,8 +29,8 @@ for (var i = 0; i < array_length(unitrenderorder); i++) {
 }
 
 //ui boxes
-draw_sprite_stretched(spr_box, 0, x + 75, y + 140, 245, 40)
-draw_sprite_stretched(spr_box, 0, x, y + 130, 74, 50)
+draw_sprite_stretched(spr_box, 0, x + 75, y + 139, 245, 41)
+draw_sprite_stretched(spr_box, 0, x, y + 129, 74, 51)
 
 //positions
 var enemycolumn = 20
