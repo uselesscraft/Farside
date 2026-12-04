@@ -27,7 +27,7 @@ function changehp(_follow, _amount, _state = 0) {
 	if (downed) { color = c_white}
 	
 	var text = instance_create_depth(_follow.x, _follow.y, _follow.depth - 1, obj_floattext)
-	text.font = fnt_Text
+	text.font = fnt_TextBattleSmall
 	text.txt = string(_amount)
 	text.col = color
 	
