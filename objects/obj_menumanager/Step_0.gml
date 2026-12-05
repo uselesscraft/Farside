@@ -1,24 +1,25 @@
 switch global.menuindex {
 	case 0:
-		obj_arrow._x = 55
+		obj_arrow._y = 94
 	break
 	
 	case 1:
-		obj_arrow._x = 160
+		obj_arrow._y = 122
 	break
 	
 	case 2:
-		obj_arrow._x = 265
+		obj_arrow._y = 151
 	break
 }
 
-obj_arrow.hor_sfx = true
+obj_arrow.hor_sfx = false 
+obj_arrow.ver_sfx = true
 
-if (movemenu(MOVE_FUNCTION.RIGHT)) {
+if (movemenu(MOVE_FUNCTION.DOWN)) {
 	global.menuindex++
 }
 
-if (movemenu(MOVE_FUNCTION.LEFT)) {
+if (movemenu(MOVE_FUNCTION.UP)) {
 	global.menuindex--
 }
 

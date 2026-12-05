@@ -1,2 +1,1 @@
-ver_sfx = true
-hor_sfx = false
+sprite_index = spr_ArrowInverse
