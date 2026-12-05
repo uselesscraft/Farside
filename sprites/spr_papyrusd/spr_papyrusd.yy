@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_papyrusd",
   "bboxMode":2,
-  "bbox_bottom":43,
+  "bbox_bottom":40,
   "bbox_left":3,
   "bbox_right":23,
   "bbox_top":26,

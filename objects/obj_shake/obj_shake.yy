@@ -10,8 +10,8 @@
   "name":"obj_shake",
   "overriddenProperties":[],
   "parent":{
-    "name":"Target - Unused",
-    "path":"folders/Objects/Effects/Target - Unused.yy",
+    "name":"Effects",
+    "path":"folders/Objects/Effects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

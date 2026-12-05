@@ -68,8 +68,8 @@
   },
   "origin":9,
   "parent":{
-    "name":"VariationOrOld",
-    "path":"folders/Sprites/Characters/Elias/Battle/VariationOrOld.yy",
+    "name":"Variation",
+    "path":"folders/Sprites/Characters/Elias/Battle/Variation.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -1,1 +1,1 @@
-sprite_index = spr_ArrowInverse
+sprite_index = spr_arrowinvert

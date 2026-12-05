@@ -189,15 +189,3 @@ switch (tag) {
 		break
 }
 
-//case asyncxample:
-		//if (waiting != noone) { break }
-		//
-		//var newtask = function() {
-		//	hahahaha
-		//}
-		//
-		//array_push(asynctasks, newtask) //return true when done, otherwise ALWAYS return false!!
-		//
-		//currentstep++
-		//break
-
