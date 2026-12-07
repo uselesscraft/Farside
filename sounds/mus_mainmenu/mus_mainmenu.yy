@@ -10,7 +10,7 @@
   "compression":3,
   "compressionQuality":10,
   "conversionMode":0,
-  "duration":26.232,
+  "duration":14.472,
   "exportDir":"Music",
   "name":"mus_mainmenu",
   "parent":{
