@@ -13,6 +13,11 @@ instance_activate_object(obj_persistent)
 instance_activate_object(obj_camera)
 instance_activate_object(obj_shake)
 
+with (obj_camera) {
+	follow = noone
+	freeze = true
+}
+
 units = [] //holds all the unit and looks like this: current member, enemy 1, enemy 2, enemy 19 871 983
 unitrenderorder = []
 
@@ -72,11 +77,6 @@ function selectaction() {
 		var _follow = allfollows[irandom(array_length(allfollows) - 1)]
 		
 		beginaction(_unit.id, action, _follow)
-		
-		with (obj_camera) {
-			follow = noone
-			freeze = true
-		}
 		
 		var shakecam = instance_create_depth(0, 0, 0, obj_shake)
 		shakecam.obj = obj_camera

@@ -17,9 +17,10 @@ gain = 0
 gain2 = 1
 
 text = [
-	["I'M THE GRRREAT PAPYRUS!", snd_TextPaps],
-	["NYEH HEH HEH HEH!!!", snd_TextPaps],
-	["OH YEAH!!", snd_TextPaps],
-	["RIGHT NEXT TO ME, THERE'S A TELEPORT DOOR.", snd_TextPaps],
-	["MAYBE TRY THAT!", snd_TextPaps]
+	["WELL HELLO THERE /yHUMAN/w!", snd_TextPaps],
+	["I AM PAPYRUS. SOME PEOPLE LIKE TO CALL ME /rTHE GREAT PAPYRUS/w!", snd_TextPaps],
+	["...", snd_TextPaps],
+	["O-OH WAIT! DON'T LEAVE /SYET/s!!", snd_TextPaps],
+	["THERE'S AN INVISIBLE TELEPORT DOOR. I-IT'S RIGHT BESIDE ME!", snd_TextPaps],
+	["YOU SHOULD PROBABLY TRY IT!!!", snd_TextPaps]
 ]

@@ -6,7 +6,7 @@ usprite = spr_eliasup
 lsprite = spr_eliasleft
 rsprite = spr_eliasright
 
-fun = false
+manual = false
 
 facing = 0
 

@@ -33,7 +33,7 @@ if (global.menuindex < 0) {
 if (interactkey()) {
 	switch global.menuindex {
 		case 0:
-			room_goto(room_fourth)
+			room_goto(room_one)
 			
 			audio_sound_gain(mus_mainmenu, 0, 240)
 		break

@@ -30,7 +30,7 @@ mouselasty = mouse_y
 mousetimer = 60
 
 //debug???
-global.inide = true //stands for ide djisfadafgh
+global.inide = false //stands for ide djisfadafgh
 
 //battle
 global.battle = false

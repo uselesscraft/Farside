@@ -1,6 +1,6 @@
 depth = -bbox_bottom
 
-if (fun == false) {
+if (manual == false) {
 	if (speed == 0 and path_speed == 0) {
 		image_index = 0
 		image_speed = 0

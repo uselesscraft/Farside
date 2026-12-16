@@ -34,7 +34,8 @@ if (floor(image_index) != oldframe) {
 	if (!instance_exists(obj_shakevertical)) {
 		var shake = instance_create_depth(0, 0, 0, obj_shakevertical)
 		shake.obj = obj_logo
-		shake.objy= y
+		shake.firsty = y
+		shake.shakedec = 0.5
 	}
 }
 

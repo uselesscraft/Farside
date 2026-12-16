@@ -1,4 +1,5 @@
 #region display stuff
+
 	if (surface_get_width(application_surface) != window_get_width() || surface_get_height(application_surface) != window_get_height()) {
 	    if (window_get_width() > 0 && window_get_height() > 0) {
 			var windowheight = window_get_height()
@@ -10,6 +11,7 @@
 			display_set_gui_size(640, 360)
 		}
 	}
+
 #endregion
 
 #region mouse
