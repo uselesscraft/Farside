@@ -33,9 +33,9 @@ if (global.menuindex < 0) {
 if (interactkey()) {
 	switch global.menuindex {
 		case 0:
-			room_goto(room_one)
-			
-			audio_sound_gain(mus_mainmenu, 0, 240)
+			if (!instance_exists(obj_roomtransitioner)) {
+				instance_create_depth(0, 0, 0, obj_roomtransitioner)
+			}
 		break
 	
 		case 1:

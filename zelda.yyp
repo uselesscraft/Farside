@@ -152,6 +152,7 @@
     {"id":{"name":"obj_papyrusactor","path":"objects/obj_papyrusactor/obj_papyrusactor.yy",},},
     {"id":{"name":"obj_parralax","path":"objects/obj_parralax/obj_parralax.yy",},},
     {"id":{"name":"obj_persistent","path":"objects/obj_persistent/obj_persistent.yy",},},
+    {"id":{"name":"obj_roomtransitioner","path":"objects/obj_roomtransitioner/obj_roomtransitioner.yy",},},
     {"id":{"name":"obj_shake","path":"objects/obj_shake/obj_shake.yy",},},
     {"id":{"name":"obj_shakevertical","path":"objects/obj_shakevertical/obj_shakevertical.yy",},},
     {"id":{"name":"obj_textbox","path":"objects/obj_textbox/obj_textbox.yy",},},
