@@ -45,8 +45,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"Logo",
-    "path":"folders/Sprites/UI/Logo.yy",
+    "name":"Invert",
+    "path":"folders/Sprites/UI/Invert.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

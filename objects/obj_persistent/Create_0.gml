@@ -22,7 +22,7 @@ global.playercontrol = true
 
 //mouse
 window_set_cursor(cr_none)
-cursor_sprite = spr_mouse
+cursor_sprite = spr_cursor
 
 mouselastx = mouse_x
 mouselasty = mouse_y

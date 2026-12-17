@@ -7,10 +7,10 @@
   },
   "bitDepth":1,
   "channelFormat":1,
-  "compression":3,
+  "compression":0,
   "compressionQuality":10,
   "conversionMode":0,
-  "duration":1.7520181,
+  "duration":1.752,
   "exportDir":"",
   "name":"snd_Select",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":44100,
+  "sampleRate":48000,
   "soundFile":"snd_Select.mp3",
   "volume":1.0,
 }

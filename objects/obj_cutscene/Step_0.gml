@@ -1,4 +1,4 @@
-#region Cutscene Logistics
+#region Cutscene Main Stuff
 
 for (var i = array_length(asynctasks) - 1; i >= 0; i--) {
 	var task = asynctasks[i]
@@ -126,6 +126,16 @@ switch (tag) {
 		
 		break
 	
+	case CUTSCENE.AUDIO: // Sets a variable to something
+		var audio = currentaction[1]
+		var looped = currentaction[2]
+		
+		audio_play_sound(audio, 10, looped)
+		
+		currentstep++
+		
+		break
+	
 	case CUTSCENE.WAIT: // Waits
 		time = currentaction[1]
 		
@@ -145,19 +155,18 @@ switch (tag) {
 		break
 	
 	case CUTSCENE.RUN_CODE:
-		var onetimefunction = currentaction[1]
-		var runningfunction = currentaction[2]
-		var condition = currentaction[3]
+		onetimefunction = currentaction[1]
+		runningfunction = currentaction[2]
+		_condition = currentaction[3]
 		
 		onetimefunction()
-		
 		
 		waiting = CUTSCENE.RUN_CODE
 		
 		waitcondition = function() {
 			runningfunction()
 			
-			if (condition()) {
+			if (_condition()) {
 				return true
 			}
 			

@@ -1,1 +1,1 @@
-text = ["How's it going in the village?", "... Terrible?", "That sucks...", "#May God be with ya!"]
+text = ["/yDa da da da/w...", "...            /n", "Oh, hey! Didn't notice you were standing here, sorry.", "I was just singing that one Pollyanna song from the Mother series...", "... Anyways, have a good rest of your day...!"]

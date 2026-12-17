@@ -20,9 +20,9 @@ function mouseinteract() {
 	//:3
 	
 	if (mouse_check_button(mb_left) or mouse_check_button(mb_right) or mouse_check_button(mb_middle)) {
-		cursor_sprite = spr_mousehighlight
+		cursor_sprite = spr_cursorhighlight
 	} else {
-		cursor_sprite = spr_mouse
+		cursor_sprite = spr_cursor
 	}
 }
 

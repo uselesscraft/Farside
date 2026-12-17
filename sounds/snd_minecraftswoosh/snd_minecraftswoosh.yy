@@ -8,9 +8,9 @@
   "bitDepth":1,
   "channelFormat":1,
   "compression":0,
-  "compressionQuality":4,
+  "compressionQuality":10,
   "conversionMode":0,
-  "duration":7.4536057,
+  "duration":5.311542,
   "exportDir":"",
   "name":"snd_minecraftswoosh",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_minecraftswoosh.wav",
+  "soundFile":"snd_minecraftswoosh.ogg",
   "volume":1.0,
 }

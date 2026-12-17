@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_button",
-    "path":"sprites/spr_button/spr_button.yy",
+    "name":"spr_notif",
+    "path":"sprites/spr_notif/spr_notif.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -98,7 +98,8 @@ while (i <= string_length(t)) {
 		
 		switch (tag) {
 			case "y": draw_set_colour(make_colour_rgb(255, 255, 185)); break //color yellow! 
-			case "r": draw_set_colour(make_colour_rgb(255, 0, 0)); break //color yellow!
+			case "r": draw_set_colour(make_colour_rgb(255, 0, 0)); break //color red!
+			case "g": draw_set_colour(make_colour_rgb(60, 130, 60)); break //color greem!
 			case "w": draw_set_colour(c_white); break //white (nothing special...)
 				
 			case "S": //uppercase S. it starts the shake effect
